@@ -1,7 +1,7 @@
 #What is this project?
 The aim of this code project is to create **a new, minimalist form of Sembl**. 
 ##What is Sembl?
-The ultimate purpose of Sembl is to empower people to *sense the connection* – which is a fundamental human faculty, although it is sometimes subordinated by the Western cultural preference for linear logic. In practical terms, Sembl is a game in which players find surprising similarities between pairs of images of cultural heritage material. 
+The ultimate purpose of [Sembl](http://sembl.net) is to empower people to *sense the connection* – which is a fundamental human faculty, although it is sometimes subordinated by the Western cultural preference for linear logic. In practical terms, Sembl is a game in which players find surprising similarities between pairs of images of cultural heritage material. 
 
 In its rather complex [current form](http://play.sembl.net), the game:
 * works for 3, 4, 5, 6 or 12 players, depending on which board you choose
