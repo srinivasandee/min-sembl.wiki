@@ -7,4 +7,4 @@ In its rather complex [current form](http://play.sembl.net), the game:
 
 The concept of Sembl is great; the 800-odd images in there are great; and if you have a cohesive, motivated group, the games work really well. But it's too complicated, and too daunting and/or demanding for players unfamiliar with the game and each other, and with different interests and capacities. And wow, *testing* a multiplayer game with so many options is difficult...
 
-'Min-Sembl' is intended as a simple-as-can-be form of the game so that casual newcomers can dip their toes in and have some fun. 
+'Min-Sembl', aka **Sembl pairs**, is intended as a simple-as-can-be form of the game so that casual newcomers can dip their toes in and have some fun. 
