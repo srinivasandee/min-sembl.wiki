@@ -1,5 +1,6 @@
+#What is this project?
 The aim of this code project is to create **a new, minimalist form of Sembl**. 
-#What is Sembl?
+##What is Sembl?
 The ultimate purpose of Sembl is to empower people to *sense the connection* – which is a fundamental human faculty, although it is sometimes subordinated by the Western cultural preference for linear logic. In practical terms, Sembl is a game in which players find surprising similarities between pairs of images of cultural heritage material. 
 
 In its rather complex [current form](http://play.sembl.net), the game:
@@ -7,7 +8,7 @@ In its rather complex [current form](http://play.sembl.net), the game:
 * has options for limiting play to a hand-curated set of images OR for also enabling players to upload their own images
 * can be hosted, so players play at the invitation of the host, or 'open', so that anyone can join. Open games are automatically generated, and if they don't get a full complement of players within a few days drop off the list of open games...
 
-#Why make a whole new version of the game?
+##Why make a whole new version of the game?
 The concept of Sembl is brilliant (actually, it comes from [a Herman Hesse novel](https://en.wikipedia.org/wiki/The_Glass_Bead_Game) via [a vagabond monk](http://twitter.com/hipbonegamer)); the 800-odd images in there are great; and if you have a cohesive, motivated group, the games work really well. But it's too complicated, and too daunting and/or demanding for players unfamiliar with the game and each other, and with different interests and capacities. And wow, *testing* a multiplayer game with so many options is difficult...
 
 'Min-Sembl', aka **Sembl pairs**, is intended as a simple-as-can-be form of the game so that casual newcomers can dip their toes in and have some fun. 
