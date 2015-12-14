@@ -19,7 +19,7 @@ The concept of Sembl is brilliant (actually, it comes from [a Herman Hesse novel
 ##Help?
 Might you want to contribute? Hooray! I'd love to hear from you, either [on Twitter](https://twitter.com/cathstyles) or via this [form](http://sembl.net/join/contact). Mean time please see:
 * the [current status](./Current-status) of the project
-* my vision for the interface/experience – [make](./'Make'-mode-(the-default-screen)), [rate](./'Rate'-mode) and [profile](./'Profile'-screen) screens
+* my vision for the interface/experience – screens for ['Make' mode](./'Make'-mode-(the-default-screen)), ['Rate' mode](./'Rate'-mode) and [Profiles](./'Profile'-screen)
 * the [Trello board](https://trello.com/b/zHL7nbI0/sembl-pairs) of bite-sized task chunks
 
 (also noting the [code of conduct](./Code-of-conduct) – which, in short, amounts to: be open, be real, be nice).
