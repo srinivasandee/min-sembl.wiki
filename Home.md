@@ -17,7 +17,7 @@ The concept of Sembl is brilliant (actually, it comes from [a Herman Hesse novel
 'Min-Sembl', aka **Sembl pairs**, is intended as a simple-as-can-be form of the game so that casual newcomers can dip their toes in, have some fun, and keep track of their favourite sembls and semblers. 
 
 ##Help?
-If you might want to contribute, see the:
+Might you want to contribute? Hooray! See the:
 * [current status](./Current-status) of the project
 * [my vision for Sembl pairs](./'Make'-mode-(the-default-screen))
 * the [Trello board](https://trello.com/b/zHL7nbI0/sembl-pairs) of bite-sized task chunks. 
