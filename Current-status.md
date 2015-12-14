@@ -1,6 +1,6 @@
 Here's the current [Sembl repo](https://github.com/cathstyles/sembl). Parts reusable for the minimalist pairs-form of the game include:
 * images and associated metadata
-* bulk uploader for new images (which I believe is currently only doable through a command-line interface)
+* bulk uploader for new images (via a command-line interface – spelling that out for my own sake)
 * the data model
 * user accounts – name, bio, photo and associated game data
 * data generated in the games (handcrafted 'sembl' text connecting a pair of images; individual and average ratings received for that sembl; rater of each sembl; sembler of the sembl; and date/time of the sembl's creation)
