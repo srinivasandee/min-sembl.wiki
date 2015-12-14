@@ -14,4 +14,4 @@ The concept of Sembl is brilliant (actually, it comes from [a Herman Hesse novel
 * the game should enable players to *connect with each other*
 * thoroughly *testing* a multiplayer game with so many options is, ahem, rather difficult...
 
-'Min-Sembl', aka **Sembl pairs**, is intended as a simple-as-can-be form of the game so that casual newcomers can dip their toes in and have some fun. 
+'Min-Sembl', aka **Sembl pairs**, is intended as a simple-as-can-be form of the game so that casual newcomers can dip their toes in, have some fun, and keep track of their favourite sembls and semblers. 
