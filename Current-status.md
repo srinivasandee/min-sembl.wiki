@@ -1,4 +1,3 @@
-## Sembl v1
 Here's the current [Sembl repo](https://github.com/cathstyles/sembl). Parts reusable for the minimalist pairs-form of the game include:
 * images and associated metadata
 * bulk uploader for new images (which I believe is currently only doable through a command-line interface)
