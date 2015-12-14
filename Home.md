@@ -3,7 +3,7 @@ The aim of this code project is to create **a new, minimalist form of Sembl**.
 ##What is Sembl?
 [Sembl](http://sembl.net) helps people to *sense the connection* – which is a fundamental human faculty, despite the Western cultural preference for (divisive) binary logic. In practical terms, Sembl is a game in which players find surprising similarities between pairs of images of cultural heritage material. (Each 'sembl' is then rated by the other players on a sliding scale of interestingness.)
 
-In its rather complex [current form](http://play.sembl.net), the game:
+In its rather complex [first form](http://play.sembl.net), the game:
 * works for 3, 4, 5, 6 or 12 players, depending on which board you choose
 * has options for limiting play to a hand-curated set of images OR for also enabling players to upload their own images
 * can be hosted, so players play at the invitation of the host, or 'open', so that anyone can join. Open games are automatically generated, and if they don't get a full complement of players within a few days drop off the list of open games...
