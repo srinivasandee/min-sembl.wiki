@@ -1,7 +1,7 @@
 #What is this project?
 The aim of this code project is to create **a new, minimalist form of Sembl**. 
 ##What is Sembl?
-[Sembl](http://sembl.net) helps people to *sense the connection* – which is a fundamental human faculty, despite the Western cultural preference for (divisive) binary logic. In practical terms, Sembl is a game in which players find surprising similarities between pairs of images of cultural heritage material. (Each 'sembl' is then rated by the other players on a sliding scale of interestingness.)
+[Sembl](http://sembl.net) helps people to *sense the connection*, which is a fundamental human faculty despite the Western cultural preference for (divisive) binary logic. In practical terms, it's a game or tool for finding surprising similarities between pairs of images of cultural heritage material. (Each 'sembl' is then rated by the other players on a sliding scale of interestingness.)
 
 In its rather complex [first form](http://play.sembl.net), the game:
 * works for 3, 4, 5, 6 or 12 players, depending on which board you choose
@@ -11,7 +11,7 @@ In its rather complex [first form](http://play.sembl.net), the game:
 ##Why make a whole new version of the game?
 The concept of Sembl is brilliant (actually, it comes from [a Herman Hesse novel](https://en.wikipedia.org/wiki/The_Glass_Bead_Game) via [a vagabond monk](http://twitter.com/hipbonegamer)); the 800+ images in there are deeply interesting; and if you have a cohesive, motivated group, the games work really well. But:
 * it's too complicated, and too daunting and/or demanding for players unfamiliar with the game and each other, and with different interests and capacities
-* the game should enable players to *connect with each other*
+* it doesn't really enable players to *connect with each other*
 * thoroughly *testing* a multiplayer game with so many options is, ahem, rather difficult...
 
 'Min-Sembl', aka **Sembl pairs**, is intended as a simple-as-can-be form of the game so that casual newcomers can dip their toes in, have some fun, and keep track of their favourite sembls and semblers. 
