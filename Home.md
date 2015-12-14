@@ -1,4 +1,4 @@
-The purpose of this code project is to create a new, minimalist form of Sembl based on the rather complex [current form](http://play.sembl.net) of the game:
+The purpose of this code project is to create a new, minimalist form of Sembl based on the rather complex [current form](http://play.sembl.net) of the game, which:
 * works for 3, 4, 5, 6 or 12 players, depending on which board you choose
 * has options for limiting play to a hand-curated set of images OR for also enabling players to upload their own images
 * can be hosted, so players play at the invitation of the host, or 'open', so that anyone can join. Open games are automatically generated, and if they don't get a full complement of players within a few days drop off the list of open games...
