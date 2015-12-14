@@ -1,3 +1,3 @@
 * Min-sembl Trello – [bite-sized task chunks](https://trello.com/b/zHL7nbI0/sembl-pairs)
-* Website for [Sembl](http://sembl.net), the overarching project
+* Sembl, the overarching project [website](http://sembl.net)
 * Sembl [blog](http://sembl.net/blog)
