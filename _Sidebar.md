@@ -1,3 +1,3 @@
 * Trello board of [bite-sized task chunks](https://trello.com/b/zHL7nbI0/sembl-pairs)
-* [Website](http://sembl.net) for the overarching project
-* [Blog](http://sembl.net/blog)
+* Website for [Sembl](http://sembl.net), the overarching project
+* Sembl [blog](http://sembl.net/blog)
