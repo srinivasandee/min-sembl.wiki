@@ -1,7 +1,7 @@
 #What is this project?
 The aim of this code project is to create **a new, minimalist form of Sembl**. 
 ##What is Sembl?
-[Sembl](http://sembl.net) helps people to *sense the connection* – which is a fundamental human faculty despite the Western cultural preference for (divisive) binary logic. In practical terms, it's a game of surprising similarities between pairs of images of cultural heritage material. (Each 'sembl' is then rated by the other players on a sliding scale of interestingness.)
+[Sembl](http://sembl.net) helps people to *sense the connection* – which is a fundamental human faculty despite the Western cultural preference for (divisive) binary logic. In concrete terms, it's a game of surprising similarities between pairs of images of cultural heritage material. (Each 'sembl' is then rated by the other players on a sliding scale of interestingness.)
 
 In its rather complex [first form](http://play.sembl.net), the game:
 * works for 3, 4, 5, 6 or 12 players, depending on which board you choose
